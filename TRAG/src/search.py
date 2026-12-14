@@ -34,6 +34,7 @@ class RAGSearch:
         return response.content
 
 
+
 # Example usage
 if __name__ == "__main__":
     rag_search = RAGSearch()
